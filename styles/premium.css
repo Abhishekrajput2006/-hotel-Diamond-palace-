@@ -1,0 +1,73 @@
+/* Premium theme: fonts, colours, rounded corners. Hatane ke liye HTML se is file ka link nikal dein. */
+@font-face{font-family:'DP Marcellus';src:url(fonts/marcellus-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'DP Manrope';src:url(fonts/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'DP Manrope';src:url(fonts/manrope-latin-ext-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+20A0-20C0}
+
+:root{
+ --dp-night:#0f2a23;--dp-deep:#091b16;--dp-ivory:#faf7f0;--dp-sand:#f2ecdf;--dp-gold-light:#e2c688;--dp-gold-text:#85652a;
+ --background:#faf7f0;--foreground:#26241f;--primary:#0f2a23;--primary-foreground:#fbf8f1;--secondary:#f2ecdf;--muted:#f2ecdf;
+ --muted-foreground:#69655c;--accent:#c6a15b;--border:#e4d9c2;--card:#fffdf9;--hero-ink:#06130f;--radius:14px;
+ --font-display:'DP Marcellus',Georgia,serif;--font-sans:'DP Manrope',system-ui,sans-serif;--default-font-family:'DP Manrope',system-ui,sans-serif;
+ --dp-gold:#c6a15b;--dp-ink:#0f2a23;--dp-cream:#f2ecdf;--dp-green:#0f2a23;
+}
+html body{font-family:var(--font-sans);background:var(--background)}
+html body :is(h1,h2,h3,h4,blockquote){font-family:var(--font-display);font-weight:400;letter-spacing:.005em}
+html body :is(h1,h2) em{font-style:normal;font-weight:400}
+.dp-stat-grid b,.photo-seal span,.brand strong{font-family:var(--font-display)!important}
+
+html body .nav-wrap .logo{height:74px}
+@media(max-width:760px){html body .nav-wrap .logo{height:52px}}
+
+/* thoda bada, saaf text */
+.main-nav a{font-size:13px;letter-spacing:.02em}
+.footer-grid p,.footer-grid>div>a,.footer-bottom{font-size:12px!important}
+.visit-section p,.visit-phone{font-size:13px}
+.topbar{font-size:11px}
+
+/* header + footer dark, taaki gold logo chamke */
+.topbar{background:var(--dp-deep);color:var(--dp-gold-light)}
+html body .nav-wrap{background:var(--dp-night);border-bottom:1px solid #c6a15b55}
+html body .main-nav a{color:#f3eee2}
+html body .main-nav a:is(:hover,.nav-active){color:var(--dp-gold-light)}
+.menu-toggle{color:var(--dp-gold-light)}
+html body footer{background:var(--dp-deep);color:#cfc9ba;border-top:2px solid var(--accent)}
+html body footer :is(p,a,.footer-bottom,span){color:#cfc9ba!important}
+html body footer :is(h4,strong,.footer-directions){color:var(--dp-gold-light)!important}
+html body footer a:hover{color:#fff!important}
+html body .footer-bottom{border-color:#ffffff1f}
+
+/* buttons: curved corners */
+html body .btn{border-radius:14px;min-height:50px;font-size:12px;font-weight:700;letter-spacing:.04em}
+html body .btn-gold,html body .nav-wrap .btn{background:linear-gradient(135deg,#ecd69d,#c6a15b 55%,#b08a45);color:#14231d;box-shadow:0 8px 20px #8a6a2f40}
+html body .btn-gold:hover,html body .nav-wrap .btn:hover{filter:brightness(1.06);box-shadow:0 12px 26px #8a6a2f59}
+html body .btn-maroon:not(.nav-book){background:var(--dp-night);color:#fbf8f1;border-color:#c6a15b80}
+html body .btn-glass{border-color:#e2c688aa;backdrop-filter:blur(8px)}
+.enquiry-form :is(input,select,textarea){border-radius:12px!important}
+html body :is(.text-link,.dp-link){border:1px solid #c6a15b99;border-radius:12px;padding:11px 18px;color:var(--dp-gold-text);font-size:11px;font-weight:700}
+html body :is(.text-link,.dp-link):hover{background:var(--dp-night);border-color:var(--dp-night);color:var(--dp-gold-light)}
+html body :is(.visit-section,.location-card) .text-link{color:var(--dp-gold-light)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* cards aur photos ke corners */
+.room-card,.x-card,.location-card,.gallery-item,.amenity,.dp-contact-cards article,.dp-explore-card,.dp-room-note{border-radius:18px;overflow:hidden}
+.dp-extra-media,.dp-editorial-pics figure,.dp-gallery-mosaic figure,.dp-room-photo,.dp-note-image,.dp-amenity-photo,.dp-video-frame{border-radius:20px;overflow:hidden}
+.x-split img,.dp-gallery-intro img,.dp-contact-hero img{border-radius:20px}
+.dp-image-tag{border-radius:10px}
+
+/* section colours */
+.x-card,.dp-contact-cards article,.dp-explore-card{background:var(--card)}
+.dp-editorial,.dp-banner,.dp-icon-list,.dp-video-feature,.dp-room-note{background:var(--dp-sand)}
+.dp-stats,.dp-quote-band{background:var(--dp-night)}
+.dp-quote-band p,.visit-section .eyebrow{color:var(--dp-gold-light)}
+.eyebrow,.dp-kicker,.dp-explore-card>span,.dp-contact-cards :is(small,a){color:var(--dp-gold-text)}
+.dp-stats .dp-kicker{color:var(--dp-gold-light)}
+.dp-extra-copy p,.dp-editorial p,.dp-room-feature p,.dp-room-note p,.dp-gallery-intro p,.dp-amenity-lead p,.dp-contact-hero p{color:var(--muted-foreground)}
+
+@media(max-width:760px){
+ html body .main-nav:is(.open,.is-open){background:var(--dp-night)!important;border-color:#c6a15b55}
+ html body .hero-actions .btn{font-size:11px}
+ .dock:before{border-radius:24px}
+}
+.enquiry-form{border-radius:22px;box-shadow:0 20px 50px #0f2a2314}
+.enquiry-form h2{margin-bottom:22px}
+@media(max-width:760px){html body .hero-scroll{display:none}}
