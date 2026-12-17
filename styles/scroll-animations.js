@@ -32,10 +32,10 @@ const rules=[
  ['.dp-gallery-intro > div > *','up'],['.dp-gallery-intro > img','zoom'],
  ['.dp-contact-hero > div > *','up'],['.dp-contact-hero > img','zoom'],
  ['.dp-quote-band > *','up'],
- ['.contact-details > *','up'],['.booking-panel','right']
+ ['.connect-head > *','up'],['.connect-qr','left'],['.connect-links > *','up'],['.contact-details > *','up'],['.booking-panel','right']
 ];
-const altSel='.room-grid > *, .amenities-grid > *, .x-grid > *, .dp-stat-grid > *, .dp-explore-grid > *, .dp-amenity-items > *, .dp-contact-cards > *, .gallery-grid > *, .dp-gallery-mosaic > *';
-const mediaSel='img, figure, picture, .about-photos > *, .dp-extra-media, .dp-room-photo, .dp-note-image, .dp-amenity-photo, .dp-video-frame, .dp-editorial-pics > *, .gallery-grid > *, .dp-gallery-mosaic > *';
+const altSel='.connect-links > *, .room-grid > *, .amenities-grid > *, .x-grid > *, .dp-stat-grid > *, .dp-explore-grid > *, .dp-amenity-items > *, .dp-contact-cards > *, .gallery-grid > *, .dp-gallery-mosaic > *';
+const mediaSel='.connect-qr, img, figure, picture, .about-photos > *, .dp-extra-media, .dp-room-photo, .dp-note-image, .dp-amenity-photo, .dp-video-frame, .dp-editorial-pics > *, .gallery-grid > *, .dp-gallery-mosaic > *';
 const tagged=new Set();
 const tag=(el,fx)=>{if(tagged.has(el)||el.closest('header,footer,.dock,.whatsapp-float')||getComputedStyle(el).display==='none')return;if(mobile){
   // mobile: photo right se aati hai, content left se; cards/gallery ek left ek right
